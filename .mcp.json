@@ -1,0 +1,12 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "wsl.exe",
+            "args": [
+                "/usr/bin/php8.4",
+                "/home/edenilson/dev/rock/rock-test/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
